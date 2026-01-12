@@ -1,0 +1,22 @@
+# ===== Go =====
+/bin/
+*.exe
+*.exe~
+*.test
+*.out
+
+# ===== Go build cache =====
+/pkg/
+*.a
+
+# ===== GoLand / JetBrains =====
+.idea/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+
